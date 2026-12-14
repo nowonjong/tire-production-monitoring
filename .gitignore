@@ -1,0 +1,17 @@
+
+
+.vs/
+[Bb]in/
+[Oo]bj/
+__pycache__/
+*.user
+*.log
+.env
+.env.*
+settings.local.json
+*.sqlite
+*.sqlite3
+*.db
+data/profiles.txt
+data/rankings.txt
+data/records.txt
